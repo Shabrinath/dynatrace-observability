@@ -91,7 +91,7 @@ Notes:
 
 1. In the Dynatrace web UI, go to **Dashboards** in the left nav.
 2. Click **Create dashboard** → give it a name (e.g.,
-   `digitalcore-devops-cicd`).
+   `devops-dashboard`).
 3. Click **Add tile** and choose a tile type:
    - **DQL tile** for querying events/logs/metrics directly (e.g.,
      `fetch dt.events.custom | filter eventType == "CUSTOM_DEPLOYMENT"`).
